@@ -8,8 +8,4 @@ Krav
 - Applikationen ska kunna ta emot bokningar.
 - Applikationen ska kunna visa bokningar.
 - Applikationen har felhantering i form av medelanden.
-- Applikationen ska rensa sin bokningsdatabas varje vecka.
-
-The project has tests and fulfills them
-The application is well tested even outside of the explicit tests
-Security is considered
+- Applikationen ska rensa sin bokningsdatabas varje.
