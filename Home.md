@@ -16,7 +16,7 @@ Minimum krav:
 
 - Ingen javascript har använts
 
-- HTML följer webbstandarden
+- HTML följer webbstandarden
 
 - Applikationen har en sida(Index.php)
 
