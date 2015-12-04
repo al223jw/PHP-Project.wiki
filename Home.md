@@ -4,7 +4,7 @@ Mitt projekt är en slags kalender som visar vecka för vecka. Den är döpt til
 
 Minimum krav:
 
--koden ska finnas tillgänglig på ett publikt repo.
+- koden ska finnas tillgänglig på ett publikt repo.
 
 -Applikationen ska finnas tillgänglig på en publik webbsida.
 
