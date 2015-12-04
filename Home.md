@@ -6,36 +6,36 @@ Minimum krav:
 
 - koden ska finnas tillgänglig på ett publikt repo.
 
--Applikationen ska finnas tillgänglig på en publik webbsida.
+- Applikationen ska finnas tillgänglig på en publik webbsida.
 
--Uppgiften är gjord individuellt
+- Uppgiften är gjord individuellt
 
--Ingen kod är kopierad, man har arbetat ensam
+- Ingen kod är kopierad, man har arbetat ensam
 
--Inga bibliotek och utomstående kod har använts
+- Inga bibliotek och utomstående kod har använts
 
--Ingen javascript har använts
+- Ingen javascript har använts
 
--HTML följer webbstandarden
+- HTML följer webbstandarden
 
--Applikationen har en sida(Index.php)
+- Applikationen har en sida(Index.php)
 
 
 Krav:
 
--Applikationen har ett logginsystem.
+- Applikationen har ett logginsystem.
 
--Applikationen ska kunna registrera nya användare
+- Applikationen ska kunna registrera nya användare
 
--Applikationen ska kunna ta emot bokningar.
+- Applikationen ska kunna ta emot bokningar.
 
--Applikationen ska kunna visa bokningar. 
+- Applikationen ska kunna visa bokningar. 
 
--Applikationen har felhantering.
+- Applikationen har felhantering.
 
--Applikationen ska rensa sin bokningsdatabas varje vecka.
+- Applikationen ska rensa sin bokningsdatabas varje vecka.
 
--Applikationen är väl testad utöver testfallen
+- Applikationen är väl testad utöver testfallen
 
 
 Testfall/Testmetod
