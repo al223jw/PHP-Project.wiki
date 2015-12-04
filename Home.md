@@ -46,18 +46,6 @@ Testmetoden som jag har använt mig av har varit manuella tester allt eftersom f
 
 Exempel kan vara då jag rensar alla notifikations, då kan jag manuellt gå in och göra så att applikationen tror att det är ny vecka och då renars hela databasen.
 
-Exempel på testfall:
-
-Testcase
-Requirement
-Goal
-Method of testing
-Status
-Datahandling
-When a new week starts the sheme should clear all the notification and leav new space for new bookings.
-Clears the scheme.
-Changing the week from week 49 to 50.
-The sheme has been cleard and ready for new bookings.
 
 
 
